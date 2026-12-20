@@ -527,3 +527,32 @@ html.lenis body {
     transition: none !important;
   }
 }
+
+/* Páginas legais (/privacidade, /termos): texto corrido com o preflight
+   do Tailwind zerado — aqui devolvemos respiro, listas e links. */
+.legal-prose h2 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  scroll-margin-top: 5rem;
+}
+.legal-prose p,
+.legal-prose ul,
+.legal-prose ol {
+  margin-bottom: 1rem;
+}
+.legal-prose ul,
+.legal-prose ol {
+  padding-left: 1.25rem;
+}
+.legal-prose ul { list-style: disc; }
+.legal-prose ol { list-style: decimal; }
+.legal-prose li { margin-bottom: 0.4rem; }
+.legal-prose li::marker { color: var(--ink-soft); }
+.legal-prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line);
+}
+.legal-prose a:hover { text-decoration-color: currentColor; }

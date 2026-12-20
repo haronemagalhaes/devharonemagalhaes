@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Instagram, Mail, MapPin, MessageCircle } from "lucide-react";
 import { AnchorLink } from "@/components/site/anchor-link";
 import { Lockup } from "@/components/site/lockup";
@@ -141,7 +142,14 @@ export default function Footer() {
             interruptor. `gap-y-3` é o respiro dessa quebra. */}
         <div className="mt-12 flex flex-col gap-5 border-t border-line pt-8 text-[13px] sm:flex-row sm:items-center sm:justify-between sm:gap-6 lg:mt-14">
           <p className="text-ink-soft">
-            © {year} {SITE_NAME}
+            © {year} {SITE_NAME} ·{" "}
+            <Link href="/privacidade" className={link}>
+              Privacidade
+            </Link>{" "}
+            ·{" "}
+            <Link href="/termos" className={link}>
+              Termos
+            </Link>
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <a
